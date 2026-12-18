@@ -1,4 +1,4 @@
-# AI Coding Course: Paid Registration Website
+# Coding Course: Paid Registration Website
 
 Arabic-first (RTL) landing page and registration for a **paid** programming course.
 Stack: React + Vite + JavaScript + Tailwind CSS v4 + Framer Motion + Lucide, with **Supabase**
